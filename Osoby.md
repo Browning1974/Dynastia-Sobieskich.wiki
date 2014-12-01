@@ -1,12 +1,12 @@
 Osoby biorace udzial w historii alternatywnej:
 
 ## Postaci historyczne
-Jan Sobieski
-Jakub Sobieski
-Marysienka Sobieska
-Andrzej Trzebnicki
+* Jan Sobieski
+* Jakub Sobieski
+* Marysienka Sobieska
+* Andrzej Trzebnicki
 
 
 ## Postaci wymyslone
-Stefan Ostrowski
-Piotr Ostrowski
+* Stefan Ostrowski
+* Piotr Ostrowski
