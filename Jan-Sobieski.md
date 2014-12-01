@@ -6,7 +6,7 @@
 * zmarl
 
 ### Stanowisko podczas POD
-Hetman wielki koronny
+Hetman wielki koronny, marszalek wielki koronny
 
 
 ## Zyciorys prawdziwy
