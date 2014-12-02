@@ -1,5 +1,14 @@
-## Postac historyczna
+### Postac historyczna, zmodyfikowana?
 
-## Zyciorys
+## Zyciorys alternatywny
+### Daty zycia:
+* urodzony ?
+* zmarl
 
+### Stanowisko podczas POD
 Pułkownik (właściciel) chorągwi wołoskiej wojsk koronnych
+
+
+## Zyciorys prawdziwy
+?
+
