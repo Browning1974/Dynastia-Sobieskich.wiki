@@ -1,10 +1,12 @@
 Osoby biorace udzial w historii alternatywnej:
 
 ## Postaci historyczne
-* Jan Sobieski
+* [Jan Sobieski](Jan Sobieski)
 * Jakub Sobieski
 * Marysienka Sobieska
 * Andrzej Trzebnicki
+* [Stefan Bidziński](Stefan Bidziński)
+* [Atanazy Miączyński](Atanazy Miączyński)
 
 
 ## Postaci wymyslone
