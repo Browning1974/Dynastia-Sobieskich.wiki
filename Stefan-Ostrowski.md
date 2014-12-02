@@ -2,12 +2,25 @@
 
 ## Zyciorys 
 ### Daty zycia:
-* urodzony 17 sierpnia 1651
+* urodzony 06 lutego 1653
 * zmarl
 
-Szlachcic z zascianka mazowieckiego
+***
+
+<p>Szlachcic z zascianka mazowieckiego
+<p>Glowna postac powiesci Mikolaja
+
+***
 
 ### Stanowisko podczas POD
-towarzysz choragwi woloskiej A. Miaczynskiego
+<p>towarzysz choragwi woloskiej A. Miaczynskiego
+<p>Jego pocztowi:
+* Piotr Ostrowski (kuzyn)
+* Wisniewski (krewny)
 
+<p> Bral udzial w wyprawie [Sobieskiego](Jan Sobieski) na czambuly tatarskie (jesien 1673). Podczas tej wyprawy, po smierci porucznika Pruszkowskiego, pod nieobecnosc dowodcy choragwi Gesickiego, przejal dowodzenie choragwia.
 
+### Dalszy rozwoj 
+
+### Charakterystyka postaci
+ubogi szlachcic z Mazowsza, syn Jakuba Ostrowskiego, urodzony w 1653 roku, który służył u boku Jakuba Sobieskiego (ojca Jana), głęboko wierzący katolik, kiepsko wykształcony, nie przykładał się również do ćwiczeń (zabaw szlacheckich). Patriota, wychowany podczas Potopu i wojny z Rosją pragnie widzieć Polskę jak najpotężniejszą. Gardzi heretykami, nienawidzi muzułmanów, ma szacunek do chłopów, bo jego rodzina gospodaruje sama na swoim. Dość chciwy, ale raczej uczciwy. Lubi się zabawić.
