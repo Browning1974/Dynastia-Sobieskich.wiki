@@ -12,8 +12,8 @@
 ### Stanowisko podczas POD
 <p>Biskup chelminski
 <p>Podkanclerzy koronny
-<p>Rywalizowal o wplywy z biskupem krakowskim,[Andrzejem Trzebickim](Trzebicki, Andrzej) 
+<p>Rywalizowal o wplywy z biskupem krakowskim, [Andrzejem Trzebickim](Trzebicki, Andrzej) 
 
 
 ## Zyciorys prawdziwy
-Patrz [Wikipedia](http://pl.wikipedia.org/wiki/Andrzej_Trzebicki)
+Patrz [Wikipedia](http://pl.wikipedia.org/wiki/Andrzej_Olszowski)
