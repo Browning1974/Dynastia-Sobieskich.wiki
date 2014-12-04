@@ -1,0 +1,14 @@
+### Postac historyczna, zmodyfikowana
+
+## Zyciorys alternatywny
+### Daty zycia:
+* urodzony 1624
+* zmarl
+
+### Stanowisko podczas POD
+<p>Hetman wielki litewski
+<p>Prywatnie wrog (Jana Sobieskiego)[Sobieski, Jan] od niepamietnych czasow
+<p>Stronnik Habsburgow i krola Michala Wisniowieckiego
+
+## Zyciorys prawdziwy
+Patrz [Wikipedia](http://pl.wikipedia.org/wiki/Micha%C5%82_Kazimierz_Pac)
