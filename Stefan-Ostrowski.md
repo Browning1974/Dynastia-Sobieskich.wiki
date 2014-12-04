@@ -15,7 +15,7 @@
 ### Stanowisko podczas POD
 <p>towarzysz choragwi woloskiej [Atanazego Miączyńskiego](Atanazy Miączyński)
 <p>Jego pocztowi:
-* Piotr Ostrowski (kuzyn)
+* [Piotr Ostrowski](Piotr Ostrowski) (kuzyn)
 * Wisniewski (krewny)
 
 <p> Bral udzial w wyprawie [Sobieskiego](Jan Sobieski) na czambuly tatarskie (jesien 1673). Podczas tej wyprawy, po smierci porucznika [Pruszkowskiego](Pruszkowski), pod nieobecnosc dowodcy choragwi [Gęsickiego](Gęsicki), przejal dowodzenie choragwia.
