@@ -6,6 +6,7 @@ Osoby biorace udzial w historii alternatywnej:
 * Marysienka Sobieska
 * [Michał Kazimierz Pac](Pac, Michał Kazimierz)
 * [Andrzej Trzebicki](Trzebicki, Andrzej)
+* [Andrzej Olszowski](Olszowski, Andrzej)
 * [Dymitr Jerzy Janusz Korybut Wiśniowiecki](Wiśniowiecki, Dymitr Jerzy Janusz Korybut)
 * [Stefan Bidziński](Bidziński, Stefan)
 * [Atanazy Miączyński](Miączyński, Atanazy)
