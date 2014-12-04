@@ -1,15 +1,15 @@
 Osoby biorace udzial w historii alternatywnej:
 
 ## Postaci historyczne
-* [Jan Sobieski](Jan Sobieski)
+* [Jan Sobieski](Sobieski, Jan)
 * Jakub Sobieski
 * Marysienka Sobieska
 * Andrzej Trzebnicki
-* [Stefan Bidziński](Stefan Bidziński)
-* [Atanazy Miączyński](Atanazy Miączyński)
+* [Stefan Bidziński](Bidziński, Stefan)
+* [Atanazy Miączyński](Miączyński, Atanazy)
 
 
 ## Postaci wymyslone
-* [Stefan Ostrowski](https://github.com/Browning1974/Dynastia-Sobieskich/wiki/Stefan-Ostrowski)
-* [Piotr Ostrowski](Piotr Ostrowski)
-* [Stanisław Starczyński](Stanisław Starczyński)
+* [Stefan Ostrowski](Ostrowski, Stefan)
+* [Piotr Ostrowski](Ostrowski, Piotr)
+* [Stanisław Starczyński](Starczyński, Stanisław)
