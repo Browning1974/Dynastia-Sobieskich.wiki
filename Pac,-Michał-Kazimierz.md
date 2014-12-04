@@ -7,7 +7,7 @@
 
 ### Stanowisko podczas POD
 <p>Hetman wielki litewski
-<p>Prywatnie wrog (Jana Sobieskiego)[Sobieski, Jan] od niepamietnych czasow
+<p>Prywatnie wrog [Jana Sobieskiego](Sobieski, Jan) od niepamietnych czasow
 <p>Stronnik Habsburgow i krola Michala Wisniowieckiego
 
 ## Zyciorys prawdziwy
