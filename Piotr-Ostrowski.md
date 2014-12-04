@@ -13,7 +13,7 @@
 ***
 
 ### Stanowisko podczas POD
-<p>pocztowy [Stefana Ostrowskiego](Stefan Ostrowski) w choragwi woloskiej [Atanazego Miączyńskiego](Atanazy Miączyński)
+<p>Pocztowy [Stefana Ostrowskiego](Stefan Ostrowski) w choragwi woloskiej [Atanazego Miączyńskiego](Atanazy Miączyński)
 
 
 <p> Bral udzial w wyprawie [Sobieskiego](Jan Sobieski) na czambuly tatarskie (jesien 1673). 
