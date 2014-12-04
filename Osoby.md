@@ -11,4 +11,5 @@ Osoby biorace udzial w historii alternatywnej:
 
 ## Postaci wymyslone
 * [Stefan Ostrowski](https://github.com/Browning1974/Dynastia-Sobieskich/wiki/Stefan-Ostrowski)
-* Piotr Ostrowski
+* [Piotr Ostrowski](Piotr Ostrowski)
+* [Stanisław Starczyński](Stanisław Starczyński)
