@@ -8,6 +8,7 @@ Osoby biorace udzial w historii alternatywnej:
 * [Andrzej Trzebicki](Trzebicki, Andrzej)
 * [Andrzej Olszowski](Olszowski, Andrzej)
 * [Dymitr Jerzy Janusz Korybut Wiśniowiecki](Wiśniowiecki, Dymitr Jerzy Janusz Korybut)
+* [Stanislaw Jan Jablonowski](Jablonowski, Stanislaw Jan)
 * [Stefan Bidziński](Bidziński, Stefan)
 * [Atanazy Miączyński](Miączyński, Atanazy)
 * [Roman Linkiewicz](Linkiewicz, Roman)
