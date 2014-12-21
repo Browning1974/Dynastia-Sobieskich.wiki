@@ -10,6 +10,7 @@ Osoby biorace udzial w historii alternatywnej:
 * [Dymitr Jerzy Janusz Korybut Wiśniowiecki](Wiśniowiecki, Dymitr Jerzy Janusz Korybut)
 * [Stanislaw Jan Jablonowski](Jablonowski, Stanislaw Jan)
 * [Stefan Bidziński](Bidziński, Stefan)
+* [Mikolaj Hieronim Sieniawski](Sieniawski, Mikolaj Hieronim)
 * [Atanazy Miączyński](Miączyński, Atanazy)
 * [Roman Linkiewicz](Linkiewicz, Roman)
 * [Łastowiecki](Łastowiecki)
