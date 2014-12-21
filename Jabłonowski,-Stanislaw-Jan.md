@@ -10,7 +10,7 @@
 ### Stanowisko podczas POD
 <p>Wojewoda ruski 
 <p>Przyjaciel i stronnik [Jana Sobieskiego](Sobieski, Jan)
-<p>Aktywnie bral udzial w intrygach Sobieskiego prze elekcja 1674
+<p>Aktywnie bral udzial w intrygach Sobieskiego przed elekcja 1674
 
 ### Dalsze dzieje
 
