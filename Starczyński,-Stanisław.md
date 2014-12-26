@@ -13,7 +13,7 @@
 ***
 
 ### Stanowisko podczas POD
-<p>towarzysz choragwi pancernej [Bidzinskiego](Bidziński, Stefan)pod dowodztwem [Łastowieckiego](Łastowiecki)
+<p>towarzysz choragwi pancernej [Bidzinskiego](Bidziński, Stefan) pod dowodztwem [Łastowieckiego](Łastowiecki)
 <p>Jego pocztowi:
 * Piotrowski 
 * Wyczyński 
