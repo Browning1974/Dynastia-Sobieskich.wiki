@@ -5,6 +5,8 @@
 * urodzony 1624
 * zmarl
 
+<p> Krewny kanclerza wielkiego litewskiego, [Krzysztofa Paca](Pac, Krzysztof)
+
 ### Stanowisko podczas POD
 <p>Hetman wielki litewski
 <p>Prywatnie wrog [Jana Sobieskiego](Sobieski, Jan) od niepamietnych czasow
