@@ -10,7 +10,7 @@
 
 ### Stanowisko podczas POD
 <p>Kanclerz wielki litewski
-<p>Stronnik krola Michala Wisniowieckiego, przywodca partii dworskiej obok biskupa [Olszowskiego](Olszowski)
+<p>Stronnik krola Michala Wisniowieckiego, przywodca partii dworskiej obok biskupa [Olszowskiego](Olszowski, Andrzej)
 
 ## Zyciorys prawdziwy
 Patrz [Wikipedia](http://pl.wikipedia.org/wiki/Krzysztof_Zygmunt_Pac)
