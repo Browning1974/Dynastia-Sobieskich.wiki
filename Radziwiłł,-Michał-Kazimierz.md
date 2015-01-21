@@ -9,6 +9,7 @@
 
 ### Stanowisko podczas POD
 <p>Hetman polny litewski
+<p>Podkanclerzy litewski
 <p>Prywatnie przyjaciel [Jana Sobieskiego](Sobieski, Jan) 
 <p>Czlonek stronnictwa "malkontentow"
 
