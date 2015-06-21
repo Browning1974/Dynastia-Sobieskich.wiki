@@ -24,3 +24,5 @@ Osoby biorace udzial w historii alternatywnej:
 * [Stefan Ostrowski](Ostrowski, Stefan)
 * [Piotr Ostrowski](Ostrowski, Piotr)
 * [Stanisław Starczyński](Starczyński, Stanisław)
+* [Peter Pirwitz](Pirwitz, Peter)
+* [Medzi Gerej](Gerej, Medzi)
