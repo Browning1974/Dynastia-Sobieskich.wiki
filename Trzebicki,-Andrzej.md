@@ -11,5 +11,8 @@
 <p>Biskup krakowski
 <p>Stronnik krola Michala Wisniowieckiego
 
+### Dalsze dzieje
+Podczas elekcji 1674 dolaczyl do przeciwnikow SObieskiego.
+
 ## Zyciorys prawdziwy
 Patrz [Wikipedia](http://pl.wikipedia.org/wiki/Andrzej_Trzebicki)
