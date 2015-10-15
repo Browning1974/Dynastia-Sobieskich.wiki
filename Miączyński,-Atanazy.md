@@ -13,6 +13,7 @@
 
 ### Dalsze dzieje
 <p>Podczas elekcji w 1674, na polecenie [Jana Sobieskiego](Jan Sobieski) sformowal dodatkowe oddzialy na Mazowszu, w tym czoragiew lekka dla brata swego, Andrzeja, w ktorej porucznikowal [Stefan Ostrowski] (Ostrowski, Stefan).
+<p>Podczas elekcji organizowal prowokacje i tumulty, ktore uzasadnialy obecnosc wojsko Sobieskiego.
 
 
 ## Zyciorys prawdziwy
