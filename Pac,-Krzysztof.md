@@ -3,7 +3,7 @@
 ## Zyciorys alternatywny
 ### Daty zycia:
 * urodzony 1621
-* zmarl 
+* zginal podczas krwawej elekcji 20 maja 1674
 
 <p> Szlachcic z jednej z najbardziej znaczacych rodzin magnackich na Litwie.
 <p> Krewny hetmana wielkiego litewskiego, [Michala Kazimierza Paca](Pac, Michal Kazimierz)
