@@ -12,7 +12,7 @@
 <p>Stronnik krola Michala Wisniowieckiego
 
 ### Dalsze dzieje
-Podczas elekcji 1674 dolaczyl do przeciwnikow SObieskiego.
+Na poczatku elekcji 1674 nalezal do zwolennikow Sobieskiego, potem jednak dolaczyl do jego przeciwnikow.
 
 ## Zyciorys prawdziwy
 Patrz [Wikipedia](http://pl.wikipedia.org/wiki/Andrzej_Trzebicki)
