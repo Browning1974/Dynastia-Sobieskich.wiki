@@ -10,10 +10,12 @@
 ### Stanowisko podczas POD
 <p>Wojewoda ruski 
 <p>Przyjaciel i stronnik [Jana Sobieskiego](Sobieski, Jan)
-<p>Aktywnie bral udzial w intrygach Sobieskiego przed elekcja 1674
+<p>Aktywnie bral udzial w intrygach Sobieskiego przed elekcja 1674.
 
 ### Dalsze dzieje
+Podczas Krwawej Elekcji stal, obok [Atanazego Miaczynskieo](Miaczynski, Atanazy) za glownymi zamieszkami i krwawymi zajsciami na polu elekcyjnym.
 
+Od 22 maja 1674 przewodniczacy Trybunalu Elekcyjnego.
 
 
 ## Zyciorys prawdziwy
