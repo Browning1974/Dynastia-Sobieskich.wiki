@@ -14,6 +14,7 @@ Osoby biorace udzial w historii alternatywnej:
 * [Stefan Bidziński](Bidziński, Stefan)
 * [Mikolaj Hieronim Sieniawski](Sieniawski, Mikolaj Hieronim)
 * [Atanazy Miączyński](Miączyński, Atanazy)
+* [Jan Andrzej Morsztyn](Morsztyn, Jan Andrzej)
 * [Roman Linkiewicz](Linkiewicz, Roman)
 * [Łastowiecki](Łastowiecki)
 * [Gęsicki](Gęsicki)
