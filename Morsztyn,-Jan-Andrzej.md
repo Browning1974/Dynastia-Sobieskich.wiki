@@ -10,6 +10,7 @@
 ### Stanowisko podczas POD
 <p>Podskarbi wielki koronny
 <p>Przyjaciel i stronnik [Jana Sobieskiego](Sobieski, Jan)
+<p>Czlonek Konfederacji Malkontentow w 1672
 <p>Aktywnie bral udzial w intrygach Sobieskiego przed elekcja 1674.
 
 ### Dalsze dzieje
