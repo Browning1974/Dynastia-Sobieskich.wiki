@@ -27,3 +27,4 @@ Osoby biorace udzial w historii alternatywnej:
 * [Stanisław Starczyński](Starczyński, Stanisław)
 * [Peter Pirwitz](Pirwitz, Peter)
 * [Medzi Gerej](Gerej, Meci)
+* [De Gourdant](De Gourdant)
