@@ -28,3 +28,4 @@ Osoby biorace udzial w historii alternatywnej:
 * [Peter Pirwitz](Pirwitz, Peter)
 * [Medzi Gerej](Gerej, Meci)
 * [De Gourdant](De Gourdant)
+* [Szymon Beczala](Beczala, Szymon)
