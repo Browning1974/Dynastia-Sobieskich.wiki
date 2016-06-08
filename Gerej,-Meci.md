@@ -8,7 +8,7 @@
 ***
 
 <p>Tatar bialogrodzki
-<p>Syn bogatego kupca z Bialogrodu, handlujacego (przed wojna) konmi z Rzeczpospolita
+<p>Syn bogatego kupca z Bialogrodu czyli Akermanu, handlujacego (przed wojna) konmi z Rzeczpospolita
 
 ***
 
