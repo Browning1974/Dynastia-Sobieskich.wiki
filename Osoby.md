@@ -1,9 +1,10 @@
 Osoby biorace udzial w historii alternatywnej:
 
 ## Postaci historyczne
+* [de Beleuze, Antonin](Antonin de Beleuze)
+* [de Bethume-Sully, François–Gaston hrabia](Francis de Bethume)
 * [Bidziński, Stefan](Bidziński, Stefan)
 * [Bruski](Bruski)
-* [de Beleuze, Antonin](Antonin de Beleuze)
 * [Gęsicki](Gęsicki)
 * [Jablonowski, Stanislaw Jan](Jabłonowski, Stanislaw Jan)
 * [Linkiewicz, Roman](Linkiewicz, Roman)
