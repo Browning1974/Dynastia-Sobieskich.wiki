@@ -1,25 +1,25 @@
 Osoby biorace udzial w historii alternatywnej:
 
 ## Postaci historyczne
-* [Stefan Bidziński](Bidziński, Stefan)
+* [Bidziński, Stefan](Bidziński, Stefan)
 * [Bruski](Bruski)
 * [de Beleuze, Antonin](Antonin de Beleuze)
 * [Gęsicki](Gęsicki)
-* [Stanislaw Jan Jablonowski](Jablonowski, Stanislaw Jan)
-* [Roman Linkiewicz](Linkiewicz, Roman)
+* [Jablonowski, Stanislaw Jan](Jablonowski, Stanislaw Jan)
+* [Linkiewicz, Roman](Linkiewicz, Roman)
 * [Łastowiecki](Łastowiecki)
-* [Atanazy Miączyński](Miączyński, Atanazy)
-* [Jan Andrzej Morsztyn](Morsztyn, Jan Andrzej)
-* [Andrzej Olszowski](Olszowski, Andrzej)
-* [Krzysztof Pac](Pac, Krzysztof)
-* [Michał Kazimierz Pac](Pac, Michał Kazimierz)
-* [Michał Kazimierz Radziwiłł](Radziwiłł, Michał Kazimierz)
-* [Mikolaj Hieronim Sieniawski](Sieniawski, Mikolaj Hieronim)
+* [Miączyński, Atanazy](Miączyński, Atanazy)
+* [Morsztyn, Jan Andrzej](Morsztyn, Jan Andrzej)
+* [Olszowski, Andrzej](Olszowski, Andrzej)
+* [Pac, Krzysztof](Pac, Krzysztof)
+* [Pac, Michał Kazimierz](Pac, Michał Kazimierz)
+* [Radziwiłł, Michał Kazimierz](Radziwiłł, Michał Kazimierz)
+* [Sieniawski, Mikolaj Hieronim](Sieniawski, Mikolaj Hieronim)
 * Jakub Sobieski
-* [Jan Sobieski](Sobieski, Jan)
+* [Sobieski, Jan](Sobieski, Jan)
 * Marysienka Sobieska
-* [Andrzej Trzebicki](Trzebicki, Andrzej)
-* [Dymitr Jerzy Janusz Korybut Wiśniowiecki](Wiśniowiecki, Dymitr Jerzy Janusz Korybut)
+* [Trzebicki, Andrzej](Trzebicki, Andrzej)
+* [Wiśniowiecki, Dymitr Jerzy Janusz Korybut](Wiśniowiecki, Dymitr Jerzy Janusz Korybut)
 
 
 ## Postaci wymyslone
