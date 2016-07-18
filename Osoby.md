@@ -23,10 +23,10 @@ Osoby biorace udzial w historii alternatywnej:
 
 
 ## Postaci wymyslone
-* [Szymon Beczala](Beczala, Szymon)
-* [Medzi Gerej](Gerej, Meci)
+* [Beczala, Szymon](Beczala, Szymon)
+* [Gerej, Medzi](Gerej, Meci)
 * [De Gourdant](De Gourdant)
-* [Stefan Ostrowski](Ostrowski, Stefan)
-* [Piotr Ostrowski](Ostrowski, Piotr)
-* [Peter Pirwitz](Pirwitz, Peter)
-* [Stanisław Starczyński](Starczyński, Stanisław)
+* [Ostrowski, Stefan](Ostrowski, Stefan)
+* [Ostrowski, Piotr](Ostrowski, Piotr)
+* [Pirwitz, Peter](Pirwitz, Peter)
+* [Starczyński, Stanisław](Starczyński, Stanisław)
