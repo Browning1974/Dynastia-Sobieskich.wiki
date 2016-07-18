@@ -15,6 +15,8 @@
 
 ### Dalsze dzieje
 Od maja 1674 czlonek Rady Senatu.
+Pelniac funkcje wielkiego podskarbiego koronnego mial bezposredni dostep do funduszy zwlaszcza dostarczanych Sobieskiemu przez Francje i czesc ich sprzeniewierzyl, budujac m.in. okazala rezydencje na terenie OTL Ursynowa.
+Oficjalnie zas wystepowal przeciwko naduzyciom finansowym urzednikow i pilnowal dobrej opinii Sobieskiego w tym wzgledzie.
 
 
 ## Zyciorys prawdziwy
