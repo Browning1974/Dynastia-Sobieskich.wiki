@@ -5,7 +5,7 @@ Osoby biorace udzial w historii alternatywnej:
 * [Bruski](Bruski)
 * [de Beleuze, Antonin](Antonin de Beleuze)
 * [Gęsicki](Gęsicki)
-* [Jablonowski, Stanislaw Jan](Jablonowski, Stanislaw Jan)
+* [Jablonowski, Stanislaw Jan](Jabłonowski, Stanislaw Jan)
 * [Linkiewicz, Roman](Linkiewicz, Roman)
 * [Łastowiecki](Łastowiecki)
 * [Miączyński, Atanazy](Miączyński, Atanazy)
