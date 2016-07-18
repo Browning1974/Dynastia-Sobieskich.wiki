@@ -2,7 +2,7 @@ Osoby biorace udzial w historii alternatywnej:
 
 ## Postaci historyczne
 * [de Beleuze, Antonin](Antonin de Beleuze)
-* [de Bethume-Sully, François–Gaston hrabia](Francis de Bethume)
+* [de Bethune-Sully, François–Gaston hrabia](Francis de Bethune)
 * [Bidziński, Stefan](Bidziński, Stefan)
 * [Bruski](Bruski)
 * [Gęsicki](Gęsicki)
