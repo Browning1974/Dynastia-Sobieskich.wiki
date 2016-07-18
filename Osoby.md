@@ -1,31 +1,31 @@
 Osoby biorace udzial w historii alternatywnej:
 
 ## Postaci historyczne
-* [Jan Sobieski](Sobieski, Jan)
-* Jakub Sobieski
-* Marysienka Sobieska
-* [Michał Kazimierz Pac](Pac, Michał Kazimierz)
-* [Michał Kazimierz Radziwiłł](Radziwiłł, Michał Kazimierz)
-* [Krzysztof Pac](Pac, Krzysztof)
-* [Andrzej Trzebicki](Trzebicki, Andrzej)
-* [Andrzej Olszowski](Olszowski, Andrzej)
-* [Dymitr Jerzy Janusz Korybut Wiśniowiecki](Wiśniowiecki, Dymitr Jerzy Janusz Korybut)
-* [Stanislaw Jan Jablonowski](Jablonowski, Stanislaw Jan)
 * [Stefan Bidziński](Bidziński, Stefan)
-* [Mikolaj Hieronim Sieniawski](Sieniawski, Mikolaj Hieronim)
-* [Atanazy Miączyński](Miączyński, Atanazy)
-* [Jan Andrzej Morsztyn](Morsztyn, Jan Andrzej)
+* [Bruski](Bruski)
+* [Gęsicki](Gęsicki)
+* [Stanislaw Jan Jablonowski](Jablonowski, Stanislaw Jan)
 * [Roman Linkiewicz](Linkiewicz, Roman)
 * [Łastowiecki](Łastowiecki)
-* [Gęsicki](Gęsicki)
-* [Bruski](Bruski)
+* [Atanazy Miączyński](Miączyński, Atanazy)
+* [Jan Andrzej Morsztyn](Morsztyn, Jan Andrzej)
+* [Andrzej Olszowski](Olszowski, Andrzej)
+* [Krzysztof Pac](Pac, Krzysztof)
+* [Michał Kazimierz Pac](Pac, Michał Kazimierz)
+* [Michał Kazimierz Radziwiłł](Radziwiłł, Michał Kazimierz)
+* [Mikolaj Hieronim Sieniawski](Sieniawski, Mikolaj Hieronim)
+* Jakub Sobieski
+* [Jan Sobieski](Sobieski, Jan)
+* Marysienka Sobieska
+* [Andrzej Trzebicki](Trzebicki, Andrzej)
+* [Dymitr Jerzy Janusz Korybut Wiśniowiecki](Wiśniowiecki, Dymitr Jerzy Janusz Korybut)
 
 
 ## Postaci wymyslone
-* [Stefan Ostrowski](Ostrowski, Stefan)
-* [Piotr Ostrowski](Ostrowski, Piotr)
-* [Stanisław Starczyński](Starczyński, Stanisław)
-* [Peter Pirwitz](Pirwitz, Peter)
+* [Szymon Beczala](Beczala, Szymon)
 * [Medzi Gerej](Gerej, Meci)
 * [De Gourdant](De Gourdant)
-* [Szymon Beczala](Beczala, Szymon)
+* [Stefan Ostrowski](Ostrowski, Stefan)
+* [Piotr Ostrowski](Ostrowski, Piotr)
+* [Peter Pirwitz](Pirwitz, Peter)
+* [Stanisław Starczyński](Starczyński, Stanisław)
