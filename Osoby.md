@@ -3,7 +3,7 @@ Osoby biorace udzial w historii alternatywnej:
 ## Postaci historyczne
 * [Stefan Bidziński](Bidziński, Stefan)
 * [Bruski](Bruski)
-* [Antonin de Beleuze](de Beleuze, Antonin)
+* [de Beleuze, Antonin](Antonin de Beleuze)
 * [Gęsicki](Gęsicki)
 * [Stanislaw Jan Jablonowski](Jablonowski, Stanislaw Jan)
 * [Roman Linkiewicz](Linkiewicz, Roman)
