@@ -15,6 +15,8 @@
 ### Dalsze dzieje
 <p>W 1673 przebywal w Polsce u boku Sobieskich
 <p>Jeszcze przed smiercia Michala Korybuta organizowal opcje profrancuska
+<p>W grudniu 1673 roku zawarl z Janem Sobieskim tzw. Traktat w Jaworowie
+<p>W lutym 1674 roku przyplynal do Gdanska wraz z pierwsza partia pieniedzy dla Jana Sobieskiego
 
 
 ## Zyciorys prawdziwy
