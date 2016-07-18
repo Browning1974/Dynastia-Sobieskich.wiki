@@ -8,9 +8,10 @@
 <p> Dyplomata francuski
 
 ### Stanowisko podczas POD
-<p>Rezydent dworu francuskiego w Warszawie
+<p>Reprezentant dworu francuskiego w Warszawie
 
 ### Dalsze dzieje
+<p>Po smierci krola Michala posredniczyl w dostarczeniu Sobieskiemu pierwszego finansowania dzialnosci politycznej Sobieskiego.
 
 ## Zyciorys prawdziwy
 
