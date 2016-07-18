@@ -12,6 +12,7 @@
 
 ### Dalsze dzieje
 <p>Po smierci krola Michala posredniczyl w dostarczeniu Sobieskiemu pierwszego finansowania dzialnosci politycznej Sobieskiego.
+<p><b>W powiesci</b> jego postaczostala wmontowana w postac pulkownika [de Beaulieu](Henri de Beaulieu)
 
 ## Zyciorys prawdziwy
 
