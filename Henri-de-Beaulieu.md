@@ -10,6 +10,7 @@
 
 ### Stanowisko podczas POD
 <p>Pulkownik w dyplomatycznej sluzbie francusikiej
+<p>Dworzanin Marii Kazimiery Sobieskiej
 
 ### Dalsze dzieje
 <p>W 1673 przebywal w Polsce u boku Sobieskich
