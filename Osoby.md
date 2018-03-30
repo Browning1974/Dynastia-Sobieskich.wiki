@@ -15,7 +15,6 @@ Osoby biorace udzial w historii alternatywnej:
 * [Pac, Krzysztof](Pac, Krzysztof)
 * [Pac, Michał Kazimierz](Pac, Michał Kazimierz)
 * [Radziwiłł, Michał Kazimierz](Radziwiłł, Michał Kazimierz)
-* [Hyde, Stuart Lawrence](Hyde)
 * [Sieniawski, Mikolaj Hieronim](Sieniawski, Mikolaj Hieronim)
 * Jakub Sobieski
 * [Sobieski, Jan](Sobieski, Jan)
@@ -28,6 +27,7 @@ Osoby biorace udzial w historii alternatywnej:
 * [Beczala, Szymon](Beczala, Szymon)
 * [Gerej, Medzi](Gerej, Meci)
 * [De Gourdant](De Gourdant)
+* [Hyde, Stuart Lawrence](Hyde)
 * [Ostrowski, Stefan](Ostrowski, Stefan)
 * [Ostrowski, Piotr](Ostrowski, Piotr)
 * [Pirwitz, Peter](Pirwitz, Peter)
