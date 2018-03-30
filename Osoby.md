@@ -28,7 +28,7 @@ Osoby biorace udzial w historii alternatywnej:
 * [Gerej, Medzi](Gerej, Meci)
 * [De Gourdant](De Gourdant)
 * [Hyde, Stuart Lawrence](Stuart Lawrence Hyde)
-* [Ostrowski, Stefan](Ostrowski, Stefan)
+* [Ostrowski, Stefan](https://github.com/Browning1974/Dynastia-Sobieskich/wiki/Ostrowski,-Stefan)
 * [Ostrowski, Piotr](Ostrowski, Piotr)
 * [Pirwitz, Peter](Pirwitz, Peter)
 * [Starczyński, Stanisław](Starczyński, Stanisław)
