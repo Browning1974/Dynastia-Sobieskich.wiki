@@ -27,7 +27,7 @@ Osoby biorace udzial w historii alternatywnej:
 * [Beczala, Szymon](Beczala, Szymon)
 * [Gerej, Medzi](Gerej, Meci)
 * [De Gourdant](De Gourdant)
-* [Hyde, Stuart Lawrence](Hyde)
+* [Hyde, Stuart Lawrence](Stuart Lawrence Hyde)
 * [Ostrowski, Stefan](Ostrowski, Stefan)
 * [Ostrowski, Piotr](Ostrowski, Piotr)
 * [Pirwitz, Peter](Pirwitz, Peter)
