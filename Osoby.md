@@ -15,6 +15,7 @@ Osoby biorace udzial w historii alternatywnej:
 * [Pac, Krzysztof](Pac, Krzysztof)
 * [Pac, Michał Kazimierz](Pac, Michał Kazimierz)
 * [Radziwiłł, Michał Kazimierz](Radziwiłł, Michał Kazimierz)
+* [Hyde, Stuart Lawrence](Hyde)
 * [Sieniawski, Mikolaj Hieronim](Sieniawski, Mikolaj Hieronim)
 * Jakub Sobieski
 * [Sobieski, Jan](Sobieski, Jan)
