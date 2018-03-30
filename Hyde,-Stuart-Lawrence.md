@@ -1,0 +1,1 @@
+Przedstawiciel kompanii angielskiej handlowej
