@@ -18,7 +18,7 @@
 * Piotrowski 
 * Wyczyński 
 
-<p> Bral udzial w wyprawie [Sobieskiego](Sobieski, Jan) na czambuly tatarskie (jesien 1673). Podczas tej wyprawy, po smierci porucznika [Łastowieckiego](Łastowiecki) przejal dowodzenie choragwia pancerna.
+<p> Bral udzial w wyprawie [Sobieskiego](Sobieski,-Jan) na czambuly tatarskie (jesien 1673). Podczas tej wyprawy, po smierci porucznika [Łastowieckiego](Łastowiecki) przejal dowodzenie choragwia pancerna.
 
 ### Dalszy rozwoj 
 
