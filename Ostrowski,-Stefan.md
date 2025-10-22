@@ -1,28 +1,28 @@
-### Postac zmyslona
+### Postać zmyślona
 
-## Zyciorys 
-### Daty zycia:
+## Życiorys 
+### Daty życia:
 * urodzony 06 lutego 1653
-* zmarl
+* zmarł
 
 ***
 
-<p>Szlachcic z zascianka mazowieckiego
-<p>Glowna postac powiesci Mikolaja
+Szlachcic z zaścianka mazowieckiego
+Głowna postać powieści Mikołaja
 
 ***
 
 ### Stanowisko podczas POD
-<p>towarzysz choragwi woloskiej [Atanazego Miączyńskiego](Miączyński, Atanazy)
-<p>Jego pocztowi:
-* [Piotr Ostrowski](Ostrowski, Piotr) (kuzyn)
-* Wisniewski (krewny)
+Towarzysz chorągwi wołoskiej [Atanazego Miączyńskiego](Miączyński, Atanazy)
+Jego pocztowi:
+* [Piotr Ostrowski](Ostrowski,-Piotr) (kuzyn) 
+* Wiśniewski (krewny)
 
-<p> Bral udzial w wyprawie [Sobieskiego](Sobieski, Jan) na czambuly tatarskie (jesien 1672). Podczas tej wyprawy, po smierci porucznika [Pruszkowskiego](Pruszkowski), pod nieobecnosc dowodcy choragwi [Gęsickiego](Gęsicki), przejal dowodzenie choragwia.
+Bral udział w wyprawie [Sobieskiego](Sobieski,-Jan) na czambuły tatarskie (jesień 1672). Podczas tej wyprawy, po śmierci porucznika [Pruszkowskiego](Pruszkowski), pod nieobecność dowódcy chorągwi [Gęsickiego](Gęsicki), przejął dowodzenie chorągwią.
 
-### Dalszy rozwoj 
-<p> Przed wyprawa [Sobieski, Jan](Sobieski,-Jan) w 1673 zakonczona bitwa pod Chocimiem zostal namiestnikiem choragwi woloskiej [Atanzego Miączyńskiego] (Miączyński,-Atanazy).
-<p> Przed elekcja (w powiesci), a przed wojna domowa w 1675 (w historii alternatywnej) zostal porucznikiem na nowo wystawionej za francuskie pieniadze choragwi lekkiej czesnika plockiego Andrzeja Miączyńskiego, brata [Atanazego] (Miączyński,-Atanazy). 
+### Dalszy rozwój 
+Przed wyprawa [Sobieski, Jan](Sobieski,-Jan) w 1673 zakończona bitwa pod Chocimiem został namiestnikiem chorągwi wołoskiej [Atanazego Miączyńskiego](Miączyński%2C-Atanazy).
+Przed elekcja (w powieści), a przed wojna domowa w 1675 (w historii alternatywnej) został porucznikiem na nowo wystawionej za francuskie pieniądze chorągwi lekkiej cześnika płockiego Andrzeja Miączyńskiego, brata [Atanazego](Miączyński%2C-Atanazy). 
 
 ## Charakterystyka postaci
-ubogi szlachcic z Mazowsza, syn Jakuba Ostrowskiego, urodzony w 1653 roku, który służył u boku Jakuba Sobieskiego (ojca [Jana](Sobieski, Jan)), głęboko wierzący katolik, kiepsko wykształcony, nie przykładał się również do ćwiczeń (zabaw szlacheckich). Patriota, wychowany podczas Potopu i wojny z Rosją pragnie widzieć Polskę jak najpotężniejszą. Gardzi heretykami, nienawidzi muzułmanów, ma szacunek do chłopów, bo jego rodzina gospodaruje sama na swoim. Dość chciwy, ale raczej uczciwy. Lubi się zabawić.
+Ubogi szlachcic z Mazowsza, syn Jakuba Ostrowskiego, urodzony w 1653 roku, który służył u boku Jakuba Sobieskiego (ojca [Jana](Sobieski,-Jan)), głęboko wierzący katolik, kiepsko wykształcony, nie przykładał się również do ćwiczeń (zabaw szlacheckich). Patriota, wychowany podczas Potopu i wojny z Rosją pragnie widzieć Polskę jak najpotężniejszą. Gardzi heretykami, nienawidzi muzułmanów, ma szacunek do chłopów, bo jego rodzina gospodaruje sama na swoim. Dość chciwy, ale raczej uczciwy. Lubi się zabawić.
