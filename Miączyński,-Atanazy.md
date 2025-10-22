@@ -5,15 +5,15 @@
 * urodzony 1639
 * zmarl
 
-<p> Szlachcic z rodu pochodzacego z Mazowsza, ale urodzony na Wolyniu (wlasciwie na dzisiejszej Lubelszczyznie, Miaczyn).
+Szlachcic z rodu pochodzącego z Mazowsza, ale urodzony na Wołyniu (wlasciwie na dzisiejszej Lubelszczyźnie, Miączyn).
 
 ### Stanowisko podczas POD
-<p>Rotmistrz (właściciel) chorągwi wołoskiej wojsk koronnych
-<p>Przyjaciel [Jana Sobieskiego](Jan Sobieski) jeszcze z czasow wojowania z ojcem Jana, Jakubem.
+Rotmistrz (właściciel) chorągwi wołoskiej wojsk koronnych
+Przyjaciel [Jana Sobieskiego](Sobieski,-Jan) jeszcze z czasów wojowania z ojcem Jana, Jakubem.
 
 ### Dalsze dzieje
-<p>Podczas elekcji w 1674, na polecenie [Jana Sobieskiego](Jan Sobieski) sformowal dodatkowe oddzialy na Mazowszu, w tym czoragiew lekka dla brata swego, Andrzeja, w ktorej porucznikowal [Stefan Ostrowski] (Ostrowski, Stefan).
-<p>Podczas elekcji organizowal prowokacje i tumulty, ktore uzasadnialy obecnosc wojsko Sobieskiego.
+Podczas elekcji w 1674, na polecenie [Jana Sobieskiego](Sobieski,-Jan) sformowal dodatkowe oddzialy na Mazowszu, w tym czoragiew lekka dla brata swego, Andrzeja, w ktorej porucznikowal [Stefan Ostrowski] (Ostrowski,-Stefan).
+Podczas elekcji organizowal prowokacje i tumulty, ktore uzasadnialy obecnosc wojsko Sobieskiego.
 
 
 ## Zyciorys prawdziwy
