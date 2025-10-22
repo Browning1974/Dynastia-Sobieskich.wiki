@@ -21,7 +21,7 @@
 <p> Bral udzial w wyprawie [Sobieskiego](Sobieski, Jan) na czambuly tatarskie (jesien 1672). Podczas tej wyprawy, po smierci porucznika [Pruszkowskiego](Pruszkowski), pod nieobecnosc dowodcy choragwi [Gęsickiego](Gęsicki), przejal dowodzenie choragwia.
 
 ### Dalszy rozwoj 
-<p> Przed wyprawa [Sobieskiego](Sobieski, Jan) w 1673 zakonczona bitwa pod Chocimiem zostal namiestnikiem choragwi woloskiej [Atanzego Miączyńskiego] (Miączyński,-Atanazy).
+<p> Przed wyprawa [Sobieski, Jan](Sobieski,-Jan) w 1673 zakonczona bitwa pod Chocimiem zostal namiestnikiem choragwi woloskiej [Atanzego Miączyńskiego] (Miączyński,-Atanazy).
 <p> Przed elekcja (w powiesci), a przed wojna domowa w 1675 (w historii alternatywnej) zostal porucznikiem na nowo wystawionej za francuskie pieniadze choragwi lekkiej czesnika plockiego Andrzeja Miączyńskiego, brata [Atanazego] (Miączyński,-Atanazy). 
 
 ## Charakterystyka postaci
