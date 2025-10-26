@@ -12,7 +12,7 @@
 
 ### Stanowisko podczas POD
 Przybyl do Warszawy pod koniec roku 1673
-Tajny poseł dworu francuskiego do Sobieskiego, wyposażony w specjalne pełnomocnictwa finansowe
+Tajny poseł dworu francuskiego do [Sobieskiego](Sobieski,-Jan), wyposażony w specjalne pełnomocnictwa finansowe
 
 ### Dalsze dzieje
 Stal sie rezydentem francuskim w Warszawie podczas bezkrolewia
