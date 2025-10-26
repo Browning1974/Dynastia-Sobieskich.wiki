@@ -5,12 +5,12 @@
 * urodzony 1645
 * zmarl
 
-<p> Szlachcic z senatorskiego rodu z Rusi Czerwonej, wojskowy.
+Szlachcic z senatorskiego rodu z Rusi Czerwonej, wojskowy.
 
 ### Stanowisko podczas POD
-<p> Chorąży wielki koronny 
-<p>pułkownik
-<p>Stronnik [Jana Sobieskiego](Sobieski, Jan), czlonek stronnictwa malkontentow w 1672
+Chorąży wielki koronny 
+pułkownik
+Stronnik [Jana Sobieskiego](Sobieski,-Jan), czlonek stronnictwa malkontentow w 1672
 
 ### Dalsze dzieje
 
