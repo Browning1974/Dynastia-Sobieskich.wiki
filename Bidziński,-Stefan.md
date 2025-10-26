@@ -10,7 +10,7 @@ Szlachcic z Sandomierskiego, doswiadczony wojskowy.
 ### Stanowisko podczas POD
 Strażnik wielki koronny 
 
-Rotmistrzm.in. chorągwi wołoskiej koronnej
+Rotmistrz m.in. chorągwi wołoskiej koronnej
 
 Przyjaciel i stronnik [Jana Sobieskiego](Sobieski,-Jan), aktywny politycznie na jego rzecz i na rzecz wzmocnienia wladzy centralnej
 
