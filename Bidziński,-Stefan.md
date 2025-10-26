@@ -5,12 +5,12 @@
 * urodzony 1630
 * zmarl
 
-<p> Szlachcic z Sandomierskiego, doswiadczony wojskowy.
+Szlachcic z Sandomierskiego, doswiadczony wojskowy.
 
 ### Stanowisko podczas POD
-<p>Strażnik wielki koronny 
-<p>rotmistrzm.in. chorągwi wołoskiej koronnej
-<p>Przyjaciel i stronnik [Jana Sobieskiego](Sobieski,-Jan), aktywny politycznie na jego rzecz i na rzecz wzmocnienia wladzy centralnej
+Strażnik wielki koronny 
+rotmistrzm.in. chorągwi wołoskiej koronnej
+Przyjaciel i stronnik [Jana Sobieskiego](Sobieski,-Jan), aktywny politycznie na jego rzecz i na rzecz wzmocnienia wladzy centralnej
 
 ### Dalsze dzieje
 
