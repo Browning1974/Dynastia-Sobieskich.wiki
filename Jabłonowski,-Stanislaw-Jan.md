@@ -15,7 +15,7 @@ Przyjaciel i stronnik [Jana Sobieskiego](Sobieski,-Jan)
 Aktywnie bral udzial w intrygach Sobieskiego przed elekcja 1674.
 
 ### Dalsze dzieje
-Podczas Krwawej Elekcji stal, obok [Atanazego Miaczynskieo](Miączyński,-Atanazy) za glownymi zamieszkami i krwawymi zajsciami na polu elekcyjnym.
+Podczas Krwawej Elekcji stal, obok [Atanazego Miaczynskiego](Miączyński,-Atanazy) za glownymi zamieszkami i krwawymi zajsciami na polu elekcyjnym.
 
 Od 22 maja 1674 przewodniczacy Trybunalu Elekcyjnego.
 
