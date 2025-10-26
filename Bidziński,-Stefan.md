@@ -10,7 +10,7 @@
 ### Stanowisko podczas POD
 <p>Strażnik wielki koronny 
 <p>rotmistrzm.in. chorągwi wołoskiej koronnej
-<p>Przyjaciel i stronnik [Jana Sobieskiego](Sobieski, Jan), aktywny politycznie na jego rzecz i na rzecz wzmocnienia wladzy centralnej
+<p>Przyjaciel i stronnik [Jana Sobieskiego](Sobieski,-Jan), aktywny politycznie na jego rzecz i na rzecz wzmocnienia wladzy centralnej
 
 ### Dalsze dzieje
 
