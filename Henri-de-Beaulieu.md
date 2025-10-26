@@ -18,7 +18,7 @@ W 1673 przebywal w Polsce u boku Sobieskich
 
 Jeszcze przed smiercia Michala Korybuta organizowal opcje profrancuska
 
-W grudniu 1673 roku zawarl z Janem Sobieskim tzw. Traktat w Jaworowie
+W grudniu 1673 roku zawarl z [Janem Sobieskim](Sobieski,-Jan) tzw. Traktat w Jaworowie
 
 W lutym 1674 roku przyplynal do Gdanska wraz z pierwsza partia pieniedzy dla Jana Sobieskiego
 
