@@ -7,7 +7,7 @@
 
 Szlachcic z jednej z najbardziej znaczacych rodzin magnackich na Litwie.
 
-Krewny hetmana wielkiego litewskiego, [Michala Kazimierza Paca](Pac,-Michal-Kazimierz)
+Krewny hetmana wielkiego litewskiego, [Michala Kazimierza Paca](Pac%2C-Michał-Kazimierz)
 
 ### Stanowisko podczas POD
 Kanclerz wielki litewski
