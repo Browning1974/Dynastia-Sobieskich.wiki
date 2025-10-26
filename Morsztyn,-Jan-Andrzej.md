@@ -5,13 +5,16 @@
 * urodzony 1621
 * zmarl
 
-<p> Polski szlachcic, polityk, administrator i poeta.
+Polski szlachcic, polityk, administrator i poeta.
 
 ### Stanowisko podczas POD
-<p>Podskarbi wielki koronny
-<p>Przyjaciel i stronnik [Jana Sobieskiego](Sobieski, Jan)
-<p>Czlonek Konfederacji Malkontentow w 1672
-<p>Aktywnie bral udzial w intrygach Sobieskiego przed elekcja 1674.
+Podskarbi wielki koronny
+
+Przyjaciel i stronnik [Jana Sobieskiego](Sobieski,-Jan)
+
+Czlonek Konfederacji Malkontentow w 1672
+
+Aktywnie bral udzial w intrygach Sobieskiego przed elekcja 1674.
 
 ### Dalsze dzieje
 Od maja 1674 czlonek Rady Senatu.
