@@ -35,7 +35,7 @@ Widział, jak „z wolnej elekcji narodziła się monarchia mieczem wymuszona”
 #### Kampania podolska (1674)
 
 Po koronacji Sobieskiego Starczyński wziął udział w wyprawie pod Kamieniec i Trembowlę. Tam ponownie spotkał Stefana Ostrowskiego, z którym połączyła go szczera żołnierska przyjaźń. Obaj walczyli pod Janowem i Buczaczem, dzieląc trudy i zwycięstwa.
-W Polach Chwały scena ich spotkania przy przeprawie przez Strypę staje się kluczowa — tam po raz pierwszy ujawnia się różnica ich przekonań:
+W "Polach Chwały" scena ich spotkania na początku kampanii staje się kluczowa — tam po raz pierwszy ujawnia się różnica ich przekonań:
 
 „W obronie wolności swej stawać przywilejem szlachcica i obywatela jest w tej Rzeczypospolitej” – powiada Starczyński, na co Ostrowski odpowiada: „Broń na króla podnieść to warcholstwo i zdrada”.
 
