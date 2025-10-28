@@ -62,7 +62,5 @@ W jego oczach Sobieski był władcą wielkim, lecz niebezpiecznym — takim, kt�
 Jego przyjaźń z Ostrowskim i Pirwitzem jest więc również alegorią współistnienia trzech tradycji:
 
 * szlacheckiego honoru,
-
 * mieszczańskiego rozumu,
-
 * i tatarskiej mądrości stepowej.
