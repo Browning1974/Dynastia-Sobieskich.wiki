@@ -14,6 +14,7 @@ Głowna postać powieści Mikołaja
 
 ### Stanowisko podczas POD
 Towarzysz chorągwi wołoskiej [Atanazego Miączyńskiego](Miączyński%2C-Atanazy)
+
 Jego pocztowi:
 * [Piotr Ostrowski](Ostrowski,-Piotr) (kuzyn) 
 * Wiśniewski (krewny)
@@ -21,7 +22,7 @@ Jego pocztowi:
 Wstąpił jako towarzysz w chorągwi lekkiej [Atanazego Miączyńskiego](Miączyński,-Atanazy). 
 Brał udział w wyprawie [Sobieskiego](Sobieski,-Jan) przeciw czambułom tatarskim w 1673 roku. W bitwie pod Niemirowem wsławił się odwagą i roztropnością, gdy po śmierci porucznika Pruszkowskiego utrzymał chorągiew w szyku i przeprowadził odwrót pod ogniem ordy.
 
-Zyskał tym samym pochwałę samego Sobieskiego, który wymienił młodego Ostrowskiego w liscie jako „żołnierza karnego i walecznego”.
+Zyskał tym samym pochwałę samego Sobieskiego, który wymienił młodego Ostrowskiego w liscie jako „_żołnierza karnego i walecznego_”.
 
 ### Dalszy rozwój 
 Przed wyprawa [Sobieski, Jan](Sobieski,-Jan) w 1673 zakończona bitwa pod Chocimiem został namiestnikiem chorągwi wołoskiej [Atanazego Miączyńskiego](Miączyński%2C-Atanazy).
@@ -32,11 +33,11 @@ Podczas dramatycznych wydarzeń „Krwawej Elekcji” Ostrowski znalazł się w�
 
 Po koronacji Jana III młody Ostrowski został porucznikiem w królewskiej chorągwi wołoskiej, włączonej do straży przybocznej monarchy. Wraz z nią brał udział w tłumieniu konfederacji litewskiej i wielkopolskiej, które wybuchły po elekcji.
 
-Te doświadczenia sprawiły, że — jak sam pisał później w swoich zapiskach — „rozumiałem już, iż wolność bez porządku rodzi tylko nędzę, a krew bratnia zrosła korzenie nowego królestwa.”
+Te doświadczenia sprawiły, że — jak sam pisał później w swoich zapiskach — „_rozumiałem już, iż wolność bez porządku rodzi tylko nędzę, a krew bratnia zrosła korzenie nowego królestwa._”
 
 #### Kampania podolska (1674)
 
-Latem tegoż roku Ostrowski dołączył do głównych sił królewskich, które ruszyły spod Lwowa na południe. W szeregach zgrupowania Sieniawskiego walczył pod Janowem i Trembowlą, gdzie wsławił się w pościgu za czambułem chana Selim Gereja.
+Latem tegoż roku Ostrowski dołączył do głównych sił królewskich, które ruszyły spod Lwowa na południe. W szeregach zgrupowania [Sieniawskiego](Sieniawski,-Mikolaj-Hieronim) walczył pod Janowem i Trembowlą, gdzie wsławił się w pościgu za czambułem chana Selim Gereja.
 
 W tych walkach odniósł lekką ranę, a za męstwo został wyróżniony przez dowództwo możliwością noszenia na lewym rękawie herbu rodu Miączyńskich.
 
